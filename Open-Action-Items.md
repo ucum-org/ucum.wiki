@@ -20,16 +20,16 @@
 
 5. Prepare supporting documentation on Properties for Allergy unit. // Eza Hafeza
     * [UCUM Committee_Meeting Summary_2024-06-25_FINAL.docx](https://docs.google.com/document/d/1xzBeDJvi1Zl9fiFQQwg2qM3ldgC4ZQ2A/edit)
-    * Due Date: 
+    * Due Date: July 8, 2025
     * Status: In progress
 
 6. Summarize and share the discussions on the use of UCUM in patient care contexts. // Christof Geßner
     * [UCUM Committee_Meeting Summary_2024-12-10_FINAL.docx](https://docs.google.com/document/d/1WI4FwBafX1yvow-590gsNgCt6JXMrRMz/edit)
-    * Due Date:
+    * Due Date: July 8, 2025
     * Status:
 
 7. Summarize and share the discussions on the use of UCUM in research contexts. // Jozef Aerts
     * [UCUM Committee_Meeting Summary_2024-12-10_FINAL.docx](https://docs.google.com/document/d/1WI4FwBafX1yvow-590gsNgCt6JXMrRMz/edit)
-    * Due Date:
+    * Due Date: July 8, 2025
     * Status:
 
