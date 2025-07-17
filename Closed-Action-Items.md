@@ -1,9 +1,23 @@
+Review and triage the outstanding issue items. Draft a process for effective and efficient review and resolution of issues. // HDS Team
+* [UCUM Committee_Meeting Summary_2025-03-11_FINAL.docx](https://docs.google.com/document/d/1iahiyMKurm2yfDULLZ4R3XBRKvJkiUIK/edit)
+* Complete
+
+Prepare guidance on how to effectively use GitHub for discussions and issue tracking. // Tim Briscoe
+* [UCUM Committee_Meeting Summary_2024-12-10_FINAL.docx](https://docs.google.com/document/d/1WI4FwBafX1yvow-590gsNgCt6JXMrRMz/edit)
+* Complete
+
+Gather data on how frequent the use of core axes of system, method, analyte is in UCUM units. // Eza Hafeza
+* [UCUM Committee_Meeting Summary_2024-03-26_Final.docx](https://docs.google.com/document/d/1Tuh8G9x9NGzvJ0UcSHNWqSbcglYOL_Sa/edit)
+* Closed
+
+Summarize and share the discussions on the use of UCUM in research contexts. // Jozef Aerts
+* [UCUM Committee_Meeting Summary_2024-12-10_FINAL.docx](https://docs.google.com/document/d/1WI4FwBafX1yvow-590gsNgCt6JXMrRMz/edit)
+* Complete
+
 Publish the draft document outlining the different artifacts within the release and their use. // Tim Briscoe
 * [UCUM Committee_Meeting Summary_2024-12-10_FINAL.docx](https://docs.google.com/document/d/1WI4FwBafX1yvow-590gsNgCt6JXMrRMz/edit)
-* Due date:
-* Status: Completed
+* Complete
 
 Reach out to potential new members and gather their CVs or bios. // April Lackey
 * [UCUM Committee_Meeting Summary_2024-08-27_FINAL.docx](https://docs.google.com/document/d/1_6UPHef0pOUodYu4MPGHo2trGYHBbJwr/edit)
-* Due Date: 2025-05-13
-* Status: Completed
+* Complete
