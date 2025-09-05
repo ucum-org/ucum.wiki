@@ -1,3 +1,7 @@
+Prepare supporting documentation on Properties for Allergy unit. // Eza Hafeza
+* [UCUM Committee_Meeting Summary_2024-06-25_FINAL (1).docx](https://github.com/user-attachments/files/21305185/UCUM.Committee_Meeting.Summary_2024-06-25_FINAL.1.docx)
+* Complete
+
 Review and triage the outstanding issue items. Draft a process for effective and efficient review and resolution of issues. // HDS Team
 * [UCUM Committee_Meeting Summary_2025-03-11_FINAL.docx](https://docs.google.com/document/d/1iahiyMKurm2yfDULLZ4R3XBRKvJkiUIK/edit)
 * Complete
