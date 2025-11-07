@@ -1,8 +1,3 @@
-Draft a document clarifying the role and meaning of annotations in UCUM. // Jozef Aertz
-* [UCUM Committee_Meeting Summary_2024-08-27_FINAL (1).docx](https://github.com/user-attachments/files/21305179/UCUM.Committee_Meeting.Summary_2024-08-27_FINAL.1.docx)
-* Due Date: July 8, 2025
-* Status: in progress
-
 Prepare a one-page document for committee discussion summarizing UCUM’s approach to annotations. // Jozef Aerts
 * https://github.com/ucum-org/ucum/wiki/2025%E2%80%9009%E2%80%9009-Meeting-Summary
 * Due Date: 2025-11-11
