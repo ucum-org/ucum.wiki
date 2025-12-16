@@ -68,7 +68,7 @@ New tasks:
     * Time to remain 3–4 p.m. Eastern Time.  
     * Request made and acknowledged that Coordinated Universal Time (UTC) be added to meeting invitations to mitigate confusion across time zones.
   * Decisions: Confirmed continuation of established cadence
-  * [text](url)New tasks: Issue 2026 meetings // April Lackey // 2025-12-12
+  * New tasks: Issue 2026 meetings // April Lackey // 2025-12-12
 
 ### NEXT MEETING DATE
 2026-02-10, 3:00 – 4:00 pm EST | 8:00 - 9:00 pm UTS 
