@@ -13,7 +13,3 @@ Determine and document the approach to identifying deprecated units in UCUM, bot
 * Due date: 2025-11-11
 * Status: in progress 
 
-Collect and summarize information on other units impacted by depreciation of U.S. survey foot for committee discussion. // Eza Hafeza
-* https://github.com/ucum-org/ucum/wiki/2025%E2%80%9009%E2%80%9009-Meeting-Summary
-* Due date: 2025-11-11
-* Status: in progress 
