@@ -1,3 +1,7 @@
+Collect and summarize information on other units impacted by depreciation of U.S. survey foot for committee discussion. // Eza Hafeza
+* https://github.com/ucum-org/ucum/wiki/2025%E2%80%9009%E2%80%9009-Meeting-Summary
+* Status: Complete 
+
 Summarize and share the discussions on the use of UCUM in patient care contexts. // Christof Geßner
 * [UCUM Committee_Meeting Summary_2024-12-10_FINAL (2).docx](https://github.com/user-attachments/files/21305188/UCUM.Committee_Meeting.Summary_2024-12-10_FINAL.2.docx)
 * Complete
