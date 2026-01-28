@@ -74,7 +74,7 @@ New tasks:
 2026-02-10, 3:00 – 4:00 pm EST | 8:00 - 9:00 pm UTC 
 
 Anticipated Topics: 
-* Discuss & approve process and documentation of unit depreciation
+* Discuss & approve process and documentation of unit deprecation
 * Review draft release
 * Continue unit discussions
 * Annotations in UCUM
