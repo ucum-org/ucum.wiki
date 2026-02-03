@@ -14,7 +14,7 @@
 * 2026-02-10 [Agenda] & [Summary] 
 
 **2025**
-  * 2025-12-02 [Agenda](https://github.com/ucum-org/ucum/wiki/2025%E2%80%9012%E2%80%9002-Meeting-Agenda) & [Summary] 
+  * 2025-12-02 [Agenda](https://github.com/ucum-org/ucum/wiki/2025%E2%80%9012%E2%80%9002-Meeting-Agenda) & [Summary](https://github.com/ucum-org/ucum/wiki/2025%E2%80%9012%E2%80%9016-Meeting-Summary) 
   * 2025-09-09 [Agenda](https://github.com/ucum-org/ucum/wiki/2025%E2%80%9009%E2%80%9009-Meeting-Agenda) & [Summary](https://github.com/ucum-org/ucum/wiki/2025%E2%80%9009%E2%80%9009-Meeting-Summary)
   * 2025-07-08 [Agenda](https://github.com/ucum-org/ucum/wiki/2025%E2%80%9007%E2%80%9008-Meeting-Agenda) & [Summary](https://github.com/ucum-org/ucum/wiki/2025%E2%80%9007%E2%80%9008-Meeting-Agenda)
   * 2025‐05‐13 [Agenda](https://github.com/ucum-org/ucum/wiki/2025%E2%80%9005%E2%80%9013-Meeting-Agenda) & [Summary](https://github.com/ucum-org/ucum/wiki/2025%E2%80%9005%E2%80%9013-Meeting-Summary)
