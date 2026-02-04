@@ -12,7 +12,7 @@
 || - Copies – term used for viral load data [#70](https://github.com/ucum-org/ucum/issues/70)
 |3:35-3:50 pm | Discussion on one of the following: | 
 || - Annotations: [Discussions.about.UCUM.annotations.2025.docx](https://github.com/user-attachments/files/22352271/Discussions.about.UCUM.annotations.2025.docx)  | Jozef Aerts |
-|| - UCUM as used in Research: [UCUM_Clinical_Research.docx](https://github.com/user-attachments/files/22175268/UCUM_Clinical_Research.1.docx) and [Global Use of UCUM in Clinical Research - ChatGPT o4-mini-high deep research executed by William Hess - 05-AUG-2025.docx](https://github.com/user-attachments/files/22175281/Global.Use.of.UCUM.in.Clinical.Research.-.ChatGPT.o4-mini-high.deep.research.executed.by.William.Hess.-.05-AUG-2025.docx)|  
+|| - UCUM as used in Research: [UCUM_Clinical_Research, Aerts](https://github.com/user-attachments/files/22175268/UCUM_Clinical_Research.1.docx) and [Global Use of UCUM in Clinical Research, Hess](https://github.com/user-attachments/files/22175281/Global.Use.of.UCUM.in.Clinical.Research.-.ChatGPT.o4-mini-high.deep.research.executed.by.William.Hess.-.05-AUG-2025.docx)| Jozef Aertz, Bill Hess 
 |3:55-4:00 pm | Review new action items and topics for next call | April Lackey, All
 |4:00 pm | Adjourn | Eza Hafeza
 
