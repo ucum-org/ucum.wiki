@@ -10,7 +10,7 @@
 || - McFarland standards [#406](https://github.com/ucum-org/ucum/issues/406) 
 || - Chemiluminescence [#377](https://github.com/ucum-org/ucum/issues/377)
 || - Degree API [#391](https://github.com/ucum-org/ucum/issues/391) 
-|3:35-3:50 pm | Annotations: [Discussions.about.UCUM.annotations.2025.docx](https://github.com/user-attachments/files/22352271/Discussions.about.UCUM.annotations.2025.docx)  | Jozef Aerts | Discussion |
+|3:35-3:50 pm | Annotations: [First draft document "The use of annotations in UCUM" #414](https://github.com/ucum-org/ucum/issues/414), [Discussions.about.UCUM.annotations.2025.docx](https://github.com/user-attachments/files/22352271/Discussions.about.UCUM.annotations.2025.docx) | Jozef Aerts | Discussion |
 |3:55-4:00 pm | Review new action items and topics for next call | April Lackey, All | Informational |
 |4:00 pm | Adjourn | Eza Hafeza
 
