@@ -10,7 +10,7 @@ Committee Members = 10  |   Attending = 6  |   Quorum = Yes
 Administrative note: All documents need to be shared as MS Word attachments/links due to firewalls inhibiting access to Google drive. 
 
 ## MEETING SUMMARY  
-### Review of [today's agenda](https://github.com/ucum-org/ucum/wiki/DRAFT-%E2%80%90%E2%80%90-2026%E2%80%9002%E2%80%9010-Meeting-Agenda) and [open action items](https://github.com/ucum-org/ucum/wiki/Open-Action-Items):
+### Review of [today's agenda](https://github.com/ucum-org/ucum/wiki/2026%E2%80%9002%E2%80%9010-Meeting-Agenda) and [open action items](https://github.com/ucum-org/ucum/wiki/Open-Action-Items):
 * Determine and document the approach to identifying deprecated units in UCUM, both from an internal operational perspective and as guidance to users. --> in progress, on today's agenda
 
 ### Next UCUM Release  
