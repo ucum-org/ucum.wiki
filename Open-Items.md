@@ -3,3 +3,5 @@ Determine and document the approach to identifying deprecated units in UCUM, bot
 * Due date: 2025-11-11
 * Status: in progress 
 
+Evergreen Item: Review [active issues flagged for "committee-review"](https://github.com/ucum-org/ucum/issues?q=state%3Aopen%20label%3A%E2%8F%B1%EF%B8%8Fcommittee-review), address any comments or questions, and close anything that is easily resolvable.
+
