@@ -2,7 +2,7 @@
 
 * [Reference Materials](https://github.com/ucum-org/ucum/wiki/Reference-documentation)
 * [Open Items](https://github.com/ucum-org/ucum/wiki/Open-Action-Items)
-* [Closed Action Items](https://github.com/ucum-org/ucum/wiki/Closed-Action-Items)
+* [Closed Items](https://github.com/ucum-org/ucum/wiki/Closed-Action-Items)
 * [Parked Topics](https://github.com/ucum-org/ucum/wiki/Parked-Topics)
 
 **2026**
