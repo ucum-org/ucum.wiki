@@ -10,7 +10,7 @@
 * 2026-10-13 [Agenda] & [Summary] 
 * 2026-08-11 [Agenda] & [Summary] 
 * 2026-06-09 [Agenda] & [Summary] 
-* 2026-04-14 [Agenda] & [Summary]  _Note: Conflicts with SNOMED Business Meetings and Expo_  
+* 2026-04-14 [Agenda](https://github.com/ucum-org/ucum/wiki/2026%E2%80%9004%E2%80%9014-Meeting-Agenda) & [Summary]  _Note: Conflicts with SNOMED Business Meetings and Expo_  
 * 2026-02-10 [Agenda](https://github.com/ucum-org/ucum/wiki/2026%E2%80%9002%E2%80%9010-Meeting-Agenda) & [Summary](https://github.com/ucum-org/ucum/wiki/2026%E2%80%9002%E2%80%9010-Meeting-Summary)
 
 **2025**
