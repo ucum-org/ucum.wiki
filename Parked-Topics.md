@@ -6,3 +6,5 @@
 1. Develop the Kind of Quantity attribute of UCUM units
 1. Redesign the request form to include attribute information and reference sources
 1. Approach to Translations
+1. Publish identifying information, Issue [#410](https://github.com/ucum-org/ucum/issues/410); deferred until the work on the new attribute status is complete. 
+
