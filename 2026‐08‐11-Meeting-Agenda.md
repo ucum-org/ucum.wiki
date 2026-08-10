@@ -3,8 +3,8 @@
 |3:00 pm | Welcome | Eza Hafeza| 
 |3:05-3:15 pm | Administrative: | | Informational
 || - Confirm quorum | April Lackey | 
-|| - Confirm Teams as the meeting platform | April Lackey 
-|| - Review agenda| April Lackey| 
+|| - Review agenda | April Lackey 
+|| - Confirm Teams as the meeting platform | April Lackey| 
 || - Update on UCUM membership | Marjorie Rallins
 || - Update on ISO Liaisonship | Marjorie Rallins, April Lackey
 |3:15-3:20 pm | Release planning and process | Tim Briscoe | Informational
