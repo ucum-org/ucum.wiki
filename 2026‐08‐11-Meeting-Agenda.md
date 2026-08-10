@@ -7,13 +7,8 @@
 || - Review agenda| April Lackey| 
 || - Update on UCUM membership | Marjorie Rallins
 || - Update on ISO Liaisonship | Marjorie Rallins, April Lackey
-|3:15-3:40 pm | Release planning and process: | Tim Briscoe | Discussion
-|| - Timeline 
-|| - Proposal to incorporate intermediate unit additions
-|| - Documentation standards
-|| - Communications plan 
-|| - Decision log status
-|3:40-3:55 pm | Unit Discussions: We will discuss what we can within the timeframe available.| Eza Hafeza, All | Decision |
+|3:15-3:20 pm | Release planning and process | Tim Briscoe | Informational
+|3:20-3:55 pm | Unit Discussions: We will discuss what we can within the timeframe available.| Eza Hafeza, All | Discussion |
 || - Revision of natural constants [#127](https://github.com/ucum-org/ucum/issues/127)
 || - Change to order of unit definitions [#293](https://github.com/ucum-org/ucum/issues/293)
 |3:55-4:00 pm | Review new items and topics for next call | April Lackey, All | Informational |
