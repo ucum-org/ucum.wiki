@@ -17,5 +17,6 @@
 [**REFERENCE MATERIALS**](https://github.com/ucum-org/ucum/wiki/Reference-documentation)
 * [Active GitHub Issues](https://github.com/ucum-org/ucum/issues) 
 * [2025-02-10 meeting summary](https://github.com/ucum-org/ucum/wiki/2026%E2%80%9002%E2%80%9010-Meeting-Summary)
+* [UCUM meeting_slides_2026-04-14_final.pdf](https://drive.google.com/file/d/1-ApTVEHYEYBk0GAOSE_1uRUDLMFUyahZ/view?usp=sharing)
 
 [**PARKED TOPICS**](https://github.com/ucum-org/ucum/wiki/Parked-Topics)
