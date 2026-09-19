@@ -49,3 +49,4 @@ Administrative note: All documents need to be shared as MS Word attachments/link
 ### NEXT MEETING: 2026-11-10, 3:00 – 4:00 pm EDT | 7:00 - 8:00 pm UTC |  9:00 pm - 10:00 pm CEST
 Anticipated Topics: 
 * Draft UCUM release with preview of new units, edited units, and status attribute changes
+* Issue 422, "technical interoperability review" (intentionally not linked; refer to the email summary provided by Bill Hess) 
