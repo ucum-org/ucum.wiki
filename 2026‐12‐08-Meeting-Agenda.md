@@ -11,7 +11,7 @@
 || - Final review and committee sign-off || Decision
 |3:20-3:30 pm | Unit Discussions: We will discuss what we can within the timeframe available.| Eza Hafeza, All |  |
 || - Leading solidus: §7 clause 3, Exhibit 1 and the definition of Oe disagree about what is inverted, [#452](https://github.com/ucum-org/ucum/issues/452#issuecomment-7049813417) | | Decision
-|3:30-3:55 pm | Approach to issues related to annotations #455 | Eza Hafeza, All | Discussion |
+|3:30-3:55 pm | Approach to issues related to annotations [#455](https://github.com/ucum-org/ucum/issues/455) | Eza Hafeza, All | Discussion |
 |4:00 pm | Adjourn | Eza Hafeza
 
 [**OPEN ITEMS**](https://github.com/ucum-org/ucum/wiki/Open-Action-Items )
