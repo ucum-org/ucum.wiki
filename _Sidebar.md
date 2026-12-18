@@ -6,7 +6,7 @@
 * [Parked Topics](https://github.com/ucum-org/ucum/wiki/Parked-Topics)
 
 **2026**
-* 2026-12-08 [Agenda](https://github.com/ucum-org/ucum/wiki/2026%E2%80%9012%E2%80%9007-Meeting-Agenda) & [Summary] 
+* 2026-12-08 [Agenda](https://github.com/ucum-org/ucum/wiki/2026%E2%80%9012%E2%80%9008-Meeting-Agenda) & [Summary] 
 * 2026-11-10 (off-cycle) [Agenda](https://github.com/ucum-org/ucum/wiki/2026%E2%80%9011%E2%80%9010-Meeting-Agenda) & [Summary](https://github.com/ucum-org/ucum/wiki/2026%E2%80%9011%E2%80%9010-Meeting-Summary)
 * 2026-08-11 [Agenda](https://github.com/ucum-org/ucum/wiki/2026%E2%80%9008%E2%80%9011-Meeting-Agenda) & [Summary](https://github.com/ucum-org/ucum/wiki/2026%E2%80%9008%E2%80%9011-Meeting-Summary) 
 * 2026-06-09 [Agenda](https://github.com/ucum-org/ucum/wiki/2026%E2%80%9006%E2%80%9009-Meeting-Agenda) & [Summary](https://github.com/ucum-org/ucum/wiki/2026%E2%80%9006%E2%80%9009-Meeting-Summary)
