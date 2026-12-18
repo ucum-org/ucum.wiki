@@ -41,3 +41,7 @@ Publish the draft document outlining the different artifacts within the release 
 Reach out to potential new members and gather their CVs or bios. // April Lackey
 * [UCUM Committee_Meeting Summary_2024-08-27_FINAL.docx](https://docs.google.com/document/d/1_6UPHef0pOUodYu4MPGHo2trGYHBbJwr/edit)
 * Complete
+
+Determine and document the approach to identifying deprecated units in UCUM, both from an internal operational perspective and as guidance to users. // Tim Briscoe
+* [UCUM Committee Meeting Summary 2025-09-09](https://github.com/ucum-org/ucum/wiki/2025%E2%80%9009%E2%80%9009-Meeting-Summary)
+* Complete  
